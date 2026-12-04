@@ -96,7 +96,7 @@ docker compose logs -f postgres api web proxy mailpit
 
 ### 4. Local Development, Build, and Tests (Optional)
 
-A `Makefile` and root `pnpm` scripts are available for local workflows:
+Run the following commands from the repository root:
 
 ```bash
 # Install workspace dependencies
@@ -107,9 +107,6 @@ pnpm test
 
 # Build both the backend and frontend packages
 pnpm build
-
-# Run migrations, seed the database, and start API (:3001) + Web (:3000) locally
-make dev
 ```
 
 ---
